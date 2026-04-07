@@ -69,12 +69,12 @@
     "prettier": "^2.8.3",
     "reflect-metadata": "^0.2.2",
     "rimraf": "^5.0.1",
-    "rollup": "^3.19.1",
+    "rollup": "^3.30.0",
     "tinybench": "^5.1.0",
     "typeorm": "^0.3.26",
     "typescript": "~5.8.3",
     "vitest": "^3.2.4",
-    "yaml": "^2.8.1"
+    "yaml": "^2.8.3"
   },
   "peerDependencies": {
     "@langchain/core": "workspace:*"

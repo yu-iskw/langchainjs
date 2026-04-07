@@ -37,7 +37,7 @@
     "tools"
   ],
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.24.0",
+    "@modelcontextprotocol/sdk": "^1.26.0",
     "debug": "^4.4.3",
     "zod": "^3.25.76 || ^4"
   },
@@ -76,7 +76,7 @@
     "langchain": "workspace:*",
     "npm-run-all2": "^8.0.4",
     "prettier": "^3.6.2",
-    "rollup": "^4.52.3",
+    "rollup": "^3.30.0",
     "ts-node": "^10.9.2",
     "typescript": "~5.8.3",
     "typescript-eslint": "^8.45.0",
